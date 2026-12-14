@@ -1,20 +1,35 @@
-# Sistema Bancário em Python 🏦
+# 💰 Sistema Bancário em Python
 
-Projetos de um sistema bancário simples desenvolvido em Python, utilizando os conceitos de **programação orientada a objetos (POO)** e **classes abstratas**. O sistema permite criar clientes, contas, registrar transações de depósito e saque, além de manter um histórico de operações.
+Projeto desenvolvido durante meus estudos de Python, com o objetivo de praticar lógica de programação e aprimorar meus conhecimentos na linguagem.
 
-🚀 Funcionalidades
+O projeto apresenta duas versões de um sistema bancário, demonstrando a evolução na organização do código e na aplicação dos conceitos de programação.
 
-- Cadastro de clientes (Pessoa Física)
-- Criação de contas correntes
-- Depósitos e saques com regras de limite
-- Histórico de transações
-- Aplicação de princípios como herança, encapsulamento e abstração
+## 📌 Versões do projeto
 
-## 🛠️ Tecnologias e Conceitos Usados
+### 1. Versão Básica
+Implementação das operações bancárias básicas:
+- Depósito;
+- Saque;
+- Consulta de extrato;
+- Limite de saques e valor máximo por operação.
 
-- Python 3.x
-- Orientação a Objetos (OOP)
-- Classes Abstratas (módulo `abc`)
-- Módulo `datetime` para registro de datas
-- PEP 8 para boas práticas de código
+**Conceitos utilizados:** variáveis, estruturas condicionais, laços de repetição e operadores matemáticos.
 
+### 2. Versão com Funções
+Evolução do sistema bancário, com melhor organização do código e novas funcionalidades:
+- Depósito, saque e extrato;
+- Cadastro de usuários;
+- Criação de contas bancárias;
+- Listagem de contas cadastradas.
+
+**Conceitos utilizados:** funções, parâmetros, retorno de valores, listas, dicionários e organização do código.
+
+## 🛠️ Tecnologias utilizadas
+- Python 3
+- Git
+- GitHub
+- Visual Studio Code
+
+## 🎯 Objetivo
+
+Praticar os fundamentos da linguagem Python, desenvolver a lógica de programação e compreender a importância da organização e reutilização de código.
